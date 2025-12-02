@@ -8,7 +8,8 @@ chrome.runtime.onMessage.addListener((
   if (msg.type === "SUMMARIZE") {
     (async () => {
       try {
-        const res = await fetch("http://localhost:3001/summarize", {
+        const res = await fetch("https://page-summarizer.onrender.com/summarize"
+, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ text: msg.text })
