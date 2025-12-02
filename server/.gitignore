@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+
+# Builds / dist output
+dist/
+build/
+
+# env files / secrets
+.env
+.env.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS junk
+.DS_Store
+Thumbs.db
